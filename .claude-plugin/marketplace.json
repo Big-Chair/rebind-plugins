@@ -1,0 +1,18 @@
+{
+  "name": "rebindit",
+  "description": "ReBind's Claude Code plugin: client review with an approval record.",
+  "owner": {
+    "name": "ReBind",
+    "url": "https://rebindit.com"
+  },
+  "plugins": [
+    {
+      "name": "rebind",
+      "source": "./plugins/rebind",
+      "author": {
+        "name": "Jon Bond",
+        "url": "https://rebindit.com"
+      }
+    }
+  ]
+}

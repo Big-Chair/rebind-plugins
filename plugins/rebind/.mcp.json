@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "rebind": {
+      "type": "http",
+      "url": "https://intent-seahorse-532.eu-west-1.convex.site/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.agent_token}"
+      }
+    }
+  }
+}
