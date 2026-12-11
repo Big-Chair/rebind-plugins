@@ -1,8 +1,8 @@
 {
   "name": "rebind",
   "displayName": "ReBind",
-  "version": "0.3.1",
-  "description": "Work ReBind client feedback from Claude Code: the hosted ReBind MCP server and the ReBind skill, connected with one pasted agent token. Only a human can approve.",
+  "version": "0.4.0",
+  "description": "Work ReBind client feedback from Claude Code: the hosted ReBind MCP server and the ReBind skill, connected by signing in to ReBind in your browser. Only a human can approve.",
   "author": {
     "name": "Jon Bond",
     "url": "https://rebindit.com"
@@ -17,15 +17,6 @@
     "claude-code": ">=2.1.328"
   },
   "network": {
-    "hosts": ["intent-seahorse-532.eu-west-1.convex.site"]
-  },
-  "userConfig": {
-    "agent_token": {
-      "type": "string",
-      "title": "ReBind agent token",
-      "description": "Mint one in ReBind under Workspace settings, on the ReBind MCP server card, and paste it here. It is shown once and expires after 90 days.",
-      "sensitive": true,
-      "required": true
-    }
+    "hosts": ["intent-seahorse-532.eu-west-1.convex.site", "clerk.rebindit.com"]
   }
 }
